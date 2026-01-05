@@ -2,7 +2,7 @@
 
 A powerful, full-stack PDF manipulation suite built with the latest modern web technologies. This project effectively replicates key functionalities of popular PDF tools, offering a seamless, high-performance user experience.
 
-![LovePDF Clone Demo](/preview.png) <!-- Replace with actual screenshot if available -->
+<!-- Replace with actual screenshot if available -->
 
 ## ✨ Features
 
